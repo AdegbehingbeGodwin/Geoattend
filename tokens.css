@@ -1,0 +1,48 @@
+/* Hallmark · macrostructure: Product Console · tone: open-source operational · anchor hue: emerald */
+:root {
+  color-scheme: light;
+  --color-page: oklch(97.8% 0.012 145);
+  --color-page-glass: oklch(97.8% 0.012 145 / 0.88);
+  --color-surface: oklch(100% 0 0);
+  --color-panel: oklch(94.8% 0.018 150);
+  --color-ink: oklch(18% 0.035 205);
+  --color-ink-muted: oklch(85% 0.018 210);
+  --color-muted: oklch(48% 0.026 190);
+  --color-border: oklch(88.8% 0.018 150);
+  --color-primary: oklch(48.5% 0.145 158);
+  --color-primary-strong: oklch(41.5% 0.13 158);
+  --color-primary-soft: oklch(48.5% 0.145 158 / 0.16);
+  --color-accent: oklch(50% 0.135 178);
+  --color-accent-soft: oklch(89% 0.055 178);
+  --color-positive: oklch(45% 0.135 150);
+  --color-positive-bg: oklch(92.5% 0.06 150);
+  --color-warm: oklch(78% 0.13 78);
+  --color-warm-strong: oklch(55% 0.13 72);
+  --color-warm-soft: oklch(93% 0.055 82);
+  --color-sky: oklch(52% 0.13 235);
+  --color-sky-soft: oklch(92% 0.045 235);
+  --color-focus: oklch(53% 0.15 175);
+  --color-map: oklch(92.5% 0.025 155);
+  --color-grid: oklch(48.5% 0.145 158 / 0.14);
+  --shadow-primary: oklch(48.5% 0.145 158 / 0.24);
+  --shadow-soft: oklch(32% 0.025 205 / 0.08);
+  --shadow-elevated: oklch(32% 0.025 205 / 0.14);
+  --font-body: var(--font-inter), Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-inter), Inter, ui-sans-serif, system-ui, sans-serif;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --text-display: clamp(3rem, 7vw, 4.5rem);
+  --text-title: clamp(1.875rem, 4vw, 2.5rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 120ms;
+  --dur-base: 180ms;
+  --rule-thin: 1px;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+}
